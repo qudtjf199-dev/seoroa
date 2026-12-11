@@ -269,6 +269,21 @@
     .benefit-card{padding:4px 14px 12px;}
     .lightbox{padding:16px;}
   }
+
+  /* ---------- HOME: 한 화면 고정 (스크롤 없음) ---------- */
+  html.is-home,html.is-home body{height:100%;overflow:hidden;}
+  html.is-home body{height:100dvh;display:flex;flex-direction:column;}
+  html.is-home main#top{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;}
+  html.is-home .hero{flex:1 1 auto;min-height:0;padding:176px 0 8px;}
+  html.is-home .hero-canvas{margin-top:0;}
+  html.is-home footer{flex:none;}
+  html.is-home .hero-video{width:max(200px,min(78vw,640px,calc((100dvh - 390px) * 1.3333)));}
+  html.is-home .hero-cta{margin-top:24px;}
+  @media (max-width:600px){
+    html.is-home .hero{padding-top:138px;}
+    html.is-home footer{padding-bottom:74px;}
+    html.is-home .hero-video{width:max(200px,min(78vw,640px,calc((100dvh - 360px) * 1.3333)));}
+  }
 </style>
 </head>
 <body>
@@ -607,6 +622,7 @@
       if (active) el.querySelectorAll('.reveal').forEach(r => io.observe(r));
     });
     document.title = isPage ? PAGES[hash] : HOME_TITLE;
+    document.documentElement.classList.toggle('is-home', !isPage);
     document.querySelectorAll('.nav-group.open').forEach(g => g.classList.remove('open'));
     window.scrollTo(0, 0);
   }
