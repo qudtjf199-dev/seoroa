@@ -162,7 +162,7 @@
   .vblock .venue-gallery{margin-top:0;}
   .rental-gallery{grid-template-columns:repeat(4,1fr);margin-top:72px;gap:8px;background:none;}
   .vscroll{position:relative;}
-  .venue-gallery.venue4{display:flex;gap:2px;background:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;}
+  .venue-gallery.venue4{display:flex;gap:2px;background:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:none;-webkit-overflow-scrolling:touch;}
   .venue-gallery.venue4::-webkit-scrollbar{display:none;}
   .vbar{display:none;position:relative;height:1px;background:var(--line);margin-top:14px;}
   .vbar.show{display:block;}
@@ -281,7 +281,7 @@
   html.is-home .hero-cta{margin-top:24px;}
   @media (max-width:600px){
     html.is-home .hero{padding-top:138px;}
-    html.is-home footer{padding-bottom:74px;}
+    html.is-home .floating-icons{bottom:96px;}
     html.is-home .hero-video{width:max(200px,min(78vw,640px,calc((100dvh - 360px) * 1.3333)));}
   }
 </style>
