@@ -92,6 +92,9 @@
   .page-head h1{font-size:clamp(16px,1.8vw,19px);font-weight:600;letter-spacing:.14em;line-height:1.7;}
   .page-head h1.it{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;letter-spacing:.06em;font-size:clamp(15px,1.7vw,18px);}
   .head-desc{max-width:560px;margin:24px auto 0;padding:0 20px;font-size:13px;line-height:1.6;color:var(--stone);}
+  .m-only{display:none;}
+  .m-p{display:block;}
+  .m-p+.m-p{margin-top:16px;}
   .lead-text{max-width:560px;margin:0 auto;font-size:12px;line-height:2;font-weight:400;text-align:center;color:var(--ink);letter-spacing:.01em;}
   .lead-text p+p{margin-top:22px;}
 
@@ -250,6 +253,8 @@
     .page-head{padding-top:150px;}
     .hero-canvas{margin-top:110px;}
     .venue4 .tile{flex:0 0 calc((100% - 2px) / 2);}
+    .d-only{display:none;}
+    .m-only{display:block;}
     .rental-gallery{grid-template-columns:repeat(2,1fr);gap:6px;}
     .floating-icons{right:20px;bottom:20px;}
     .floating-icons a{width:40px;height:40px;}
@@ -334,7 +339,7 @@
     <div class="page-head">
       <div class="eyebrow">Wedding — Venue</div>
       <h1>VENUE</h1>
-      <p class="head-desc">서로아는 사계절 언제든 예식을 올릴 수 있는 프라이빗 웨딩 베뉴입니다.<br>온실 예식과 야외 예식 중, 원하시는 분위기에 맞춰 두 분만의 커스텀 웨딩을 완성해 보세요.</p>
+      <p class="head-desc"><span class="d-only">서로아는 사계절 언제든 예식을 올릴 수 있는 프라이빗 웨딩 베뉴입니다.<br>온실 예식과 야외 예식 중, 원하시는 분위기에 맞춰 두 분만의 커스텀 웨딩을 완성해 보세요.</span><span class="m-only"><span class="m-p">서로아는 사계절 언제든 예식을<br>올릴 수 있는 프라이빗 웨딩 베뉴입니다.</span><span class="m-p">온실 예식과 야외 예식 중 원하시는 분위기에 맞춰<br>기억에 남는 두 분만의 커스텀 웨딩을 완성해 보세요.</span></span></p>
     </div>
     <div class="wrap">
     <div class="vblock reveal">
@@ -447,7 +452,7 @@
     </div>
     <div class="wrap">
       <div class="lead-text reveal">
-        <p>팝업 스토어, 런칭 쇼케이스, VIP 프라이빗 행사,<br>룩북 촬영 등 목적에 맞는 맞춤형 공간 대관이 가능합니다.</p>
+        <p>팝업 스토어, 런칭 쇼케이스, VIP 프라이빗 행사, 기업행사,<br>룩북 촬영 등 목적에 맞는 맞춤형 공간 대관이 가능합니다.</p>
         <p>자세한 안내는 <a href="http://pf.kakao.com/_ftkxfX" target="_blank" rel="noopener" style="text-decoration:underline;">카카오톡 채널 ‘서로아’</a>로 문의 부탁드립니다.</p>
       </div>
       <div class="tile-grid rental-gallery reveal">
