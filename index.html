@@ -2,6 +2,13 @@
 <html lang="ko">
 <head>
 <meta name="naver-site-verification" content="93ba0c803347de0227ccb5d02ddcc80eb95b0fd5" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-76BB9X5HK7"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-76BB9X5HK7',{send_page_view:false});
+</script>
 <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAADbUlEQVR42u3ZQUgyWxgG4DMloUhokRgNo5bWSFOCKS4MtAgCJ9soBFGRlEjosloVVLaRIoKggty0mWjRMmsTSTVtoiSJgiCkokVSWGgSljPnXwgXbv+Fu7lc+OF7l4cPvvNw3t0hMMboT04Z+sMDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wHg8PCQZVmj0WgwGGiaDoVC+Xw+EonQNG2z2UwmU1tbm1arDYfDCKGtra2Ojg6KokiSNBqNY2Njz8/PmUzGbrdbrVaGYWiaZhjG5XJtbGwghO7u7nw+X1NTE0mSGo2mu7t7d3cXIYQxxhh/f3+X7oAxFgQBIRQIBHQ6XU9PTy6XK838gwD/PVqtVi6Xe73ehYWFwcFBv99/f38fDoelUqnH49ne3uY4bnNz8+bmhud5lUql1+tXV1djsVh/f79UKvX5fOl02mg0kiTJcdzZ2RnHcfX19QqFguf5vr4+mUzm9/tjsdji4iJFURRFJRIJjHEqlZqYmCgWiyUJxjgajVZXV3u93tra2vHx8b/Of0TywxMIBE5PT19fX/f29kRRrKurKxQKZWVlMpns7e2N5/lCoVBVVTU8PLy0tJTL5ViWDQaDCCGKouLxeDKZTKfTMpmsUCjEYrHKyspsNlteXm6z2YrFYjKZVKvVs7OzJEmyLMvz/MHBQSKRMJvNcrm8vb2dIAhRFCUSydXV1czMjMFgmJ+fn5ubW19fdzqdvb29vz/ATwBBEEqlsrW1VaFQRKPR4+PjgYGBioqKj48PpVJpt9sFQRBF8ejoyGazKRSKk5OTlZUVrVbLcdz7+zvLsmq1Op/Pf319qVQqlUp1eXn58vLicDicTmdjY2M8Hp+envZ4PNfX1+fn5zU1NRaLBSH0+fl5cXHhdrslEkkmkwkGg4IgCIIwNDREEERNTc3k5GRDQwPDMP9SoZ2dHYfDodfrDQaD1WoNh8OiKEYikZaWFrvdbjabLRZLc3Oz2+0uDXd1dWk0GpIkGYYJhULpdDqTyTidTovF8vT0hDHOZrOdnZ0mk+nh4eHx8XFkZKRUMJ1O53K59vf3McaiKJa2C4KAMV5eXtbpdFNTU6lU6vb2NpVKra2t0TQ9Ojr6e4UI+KEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPzv+QWrbL/Wch1ihgAAAABJRU5ErkJggg==">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -656,6 +663,7 @@
       if (active) el.querySelectorAll('.reveal').forEach(r => io.observe(r));
     });
     document.title = isPage ? PAGES[hash] : HOME_TITLE;
+    try{ if(typeof gtag==='function'){ gtag('event','page_view',{page_title:document.title,page_location:location.origin+location.pathname+(isPage?hash:''),page_path:'/'+(isPage?hash:'')}); } }catch(e){}
     document.documentElement.classList.toggle('is-home', !isPage);
     document.documentElement.classList.toggle('is-about', hash === '#about');
     document.querySelectorAll('.nav-group.open').forEach(g => g.classList.remove('open'));
