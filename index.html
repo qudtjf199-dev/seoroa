@@ -84,6 +84,7 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
   .nav-group:hover .caret{transform:rotate(180deg);}
   .nav-dropdown{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:16px;opacity:0;pointer-events:none;transition:opacity .2s ease;}
   .nav-group:hover .nav-dropdown,.nav-group:focus-within .nav-dropdown,.nav-group.open .nav-dropdown{opacity:1;pointer-events:auto;}
+  .nav-group.closed .nav-dropdown{opacity:0 !important;pointer-events:none !important;}
   .nav-dropdown-inner{background:var(--white);border:1px solid var(--line);padding:14px 20px;white-space:nowrap;display:flex;flex-direction:column;gap:10px;}
   .nav-dropdown-inner a{font-size:12px;letter-spacing:.05em;color:var(--stone);}
   .nav-dropdown-inner a:hover{color:var(--ink);}
@@ -642,10 +643,18 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
   // 모바일에서는 드롭다운을 탭으로 열기
   document.querySelectorAll('.nav-group').forEach(group => {
     group.addEventListener('click', (e) => {
-      if (window.innerWidth <= 900 && !e.target.closest('a')) {
+      if (e.target.closest('a')) {
+        group.classList.remove('open');
+        group.classList.add('closed');
+        if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+        return;
+      }
+      group.classList.remove('closed');
+      if (window.innerWidth <= 900) {
         group.classList.toggle('open');
       }
     });
+    group.addEventListener('mouseleave', () => group.classList.remove('closed'));
     group.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); group.classList.toggle('open'); }
     });
