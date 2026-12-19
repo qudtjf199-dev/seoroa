@@ -235,6 +235,32 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
 
   /* faq */
   .faq{max-width:640px;margin:0 auto;}
+  .est{max-width:640px;margin:0 auto;}
+  .est-lab{font-size:11px;letter-spacing:.14em;color:var(--stone);margin:0 0 10px;}
+  .est-field{margin-bottom:34px;}
+  .est input[type=number]{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:1px solid var(--line);background:var(--white);color:var(--ink);border-radius:0;-webkit-appearance:none;appearance:none;}
+  .est input[type=number]:focus{outline:none;border-color:var(--ink);}
+  .est-hint{font-size:11.5px;color:var(--stone);margin-top:8px;}
+  .est-meals{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+  .est-meal{font:inherit;text-align:left;padding:14px 12px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;min-height:44px;}
+  .est-meal b{display:block;font-size:13px;font-weight:600;margin-bottom:4px;}
+  .est-meal span{display:block;font-size:11.5px;color:var(--stone);line-height:1.5;}
+  .est-meal[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);}
+  .est-meal[aria-pressed="true"] b,.est-meal[aria-pressed="true"] span{color:var(--white);}
+  .est-opt{display:flex;align-items:center;gap:10px;font-size:13px;cursor:pointer;min-height:44px;}
+  .est-opt input{width:18px;height:18px;accent-color:var(--ink);}
+  .est-list{border-top:1px solid var(--ink);}
+  .est-row{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:13.5px;}
+  .est-row small{display:block;font-size:11.5px;color:var(--stone);margin-top:4px;}
+  .est-row .v{font-weight:600;white-space:nowrap;}
+  .est-total{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:24px 0 8px;}
+  .est-total .k{font-size:13px;font-weight:600;letter-spacing:.06em;}
+  .est-total .v{font-size:22px;font-weight:600;}
+  .est-note{font-size:11.5px;color:var(--stone);line-height:1.8;margin-top:14px;}
+  @media(max-width:600px){.est-meal{padding:12px 8px;}.est-meal b{font-size:12px;}.est-meal span{font-size:10.5px;}.est-total .v{font-size:19px;}}
+  .faq-cat{max-width:640px;margin:44px auto 14px;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--ink);display:flex;gap:12px;align-items:baseline;}
+  .faq-cat span{color:var(--accent);font-family:'Cormorant Garamond',serif;font-size:15px;}
+  .faq-cat:first-child{margin-top:0;}
   .faq details{border-bottom:1px solid var(--line);}
   .faq details:first-child{border-top:1px solid var(--ink);}
   .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-size:14.5px;font-weight:600;min-height:44px;}
@@ -358,14 +384,16 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
           </div>
         </li>
         <li class="nav-group" tabindex="0">
-          <span>Rental <span class="caret">▾</span></span>
+          <span>Baby <span class="caret">▾</span></span>
           <div class="nav-dropdown">
             <div class="nav-dropdown-inner">
               <a href="#birthday">FIRST BIRTHDAY</a>
-              <a href="#rental">SPACE RENTAL</a>
+              <a href="#babypricing">PRICING</a>
+              <a href="#babyfaq">FAQ</a>
             </div>
           </div>
         </li>
+        <li><a href="#rental">Rental</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -493,7 +521,7 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
   <!-- ================= EVENT: FIRST BIRTHDAY ================= -->
   <section id="birthday" class="page-section">
     <div class="page-head">
-      <div class="eyebrow">Rental — First Birthday</div>
+      <div class="eyebrow">Baby — First Birthday</div>
       <h1>FIRST BIRTHDAY</h1>
     </div>
     <div class="wrap">
@@ -594,6 +622,107 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
     </div>
   </section>
 
+  <section id="babyfaq" class="page-section">
+    <div class="page-head">
+      <div class="eyebrow">Baby — FAQ</div>
+      <h1>돌잔치 자주 묻는 질문</h1>
+    </div>
+    <div class="wrap">
+      <div class="faq-cat reveal"><span>01</span>이용 비용 및 예약</div>
+      <div class="faq reveal">
+        <details><summary>패키지에는 어떤 서비스가 포함되나요?</summary><p>▪️ 실내·야외 3시간 단독 대관<br>▪️ 커스텀 생화 돌상<br>▪️ 생화 테이블 스타일링<br>▪️ 포토테이블 및 포토존<br>▪️ 입구 포스터 및 맞춤 인쇄물<br>▪️ 전문 돌잔치 사회자<br>▪️ 기본 음향시설 및 성장영상 상영 지원<br>▪️ 생화 및 돌상 구성품 포장</p></details>
+        <details><summary>인원에 따른 추가 비용이 있나요?</summary><p>기본 패키지에는 50인까지의 좌석이 포함되어 있으며, 51인부터는 1인당 2만 원의 좌석 추가 비용이 발생합니다. 식사 비용은 별도입니다.</p></details>
+        <details><summary>최대 몇 명까지 이용할 수 있나요?</summary><p>실내 기준 최대 250명까지 이용 가능합니다.</p></details>
+        <details><summary>쌍둥이 돌잔치도 가능한가요?</summary><p>네. 쌍둥이 돌잔치는 30만 원의 추가 비용이 발생합니다.</p></details>
+        <details><summary>예약은 어떻게 진행되나요?</summary><p>카카오톡 채널을 통해 희망 날짜와 시간, 예상 인원, 아기 이름, 연락처를 보내주시면 예약 가능 여부와 계약 절차를 안내해 드립니다.</p></details>
+        <details><summary>계약금과 잔금은 언제 결제하나요?</summary><p>계약금은 계약일에 결제하며 7일 이내 전액 환불 가능합니다. 잔금은 행사 당일에 최종 정산 합니다.</p></details>
+      </div>
+      <div class="faq-cat reveal"><span>02</span>공간 및 대관</div>
+      <div class="faq reveal">
+        <details><summary>다른 행사와 공간을 함께 사용하나요?</summary><p>서로아는 대관 시간 동안 실내와 야외 공간 전체를 오직 한 가족만을 위해 단독으로 제공합니다.</p></details>
+        <details><summary>대관 시간은 어떻게 되나요?</summary><p>기본 대관 시간은 3시간이며, 계절에 따라 아래 시간대 중 선택하실 수 있습니다.<br>▪️ 점심 12시 행사시작 (11:00 – 14:00)<br>▪️ 저녁 17시 행사시작 (16:00 – 19:00)<br>오전과 오후 각각 한 팀씩, 하루 최대 두 팀만 사전 예약제로 운영합니다.</p></details>
+        <details><summary>대관 시간 전 미리 입장할 수 있나요?</summary><p>대관 시간 이전에 도착하시는 경우 돌잔치 준비 및 공간 정리를 진행하여 대기 시간이 발생하거나 입장이 어려울 수 있습니다.</p></details>
+        <details><summary>대관 시간 연장이 가능한가요?</summary><p>사전 미팅 때 말씀주시면 체크 후 안내드리겠습니다. (연장 시 금액 추가 발생)</p></details>
+        <details><summary>야외 정원에서도 촬영할 수 있나요?</summary><p>네. 대관 시간 내에 마운틴뷰, 폭포뷰, 야외 정원, 유리온실 등 다양한 포토 스팟에서 자유롭게 촬영하실 수 있습니다.</p></details>
+        <details><summary>비가 오는 날에도 돌잔치가 가능한가요?</summary><p>네. 아름다운 마운틴뷰를 담은 유리온실과 실내 공간이 마련되어 있어 우천 시에도 돌잔치와 기념 촬영이 가능합니다.</p></details>
+        <details><summary>반려동물과 함께 입장할 수 있나요?</summary><p>네. 소중한 가족인 반려동물과 함께 특별한 하루를 보내실 수 있습니다.</p></details>
+      </div>
+      <div class="faq-cat reveal"><span>03</span>돌상 및 플라워 디렉팅</div>
+      <div class="faq reveal">
+        <details><summary>돌상은 어떤 스타일로 준비되나요?</summary><p>전통 돌상과 현대 돌상 두 가지 스타일 중 선택하실 수 있으며, 원하시는 색감에 맞춰 생화로 연출해 드립니다.</p></details>
+        <details><summary>돌잔치 플라워 디렉팅은 누가 진행하나요?</summary><p>돌잔치 플라워는 플라워다비 대표가 담당합니다.<br>행사 전에 플라워 및 행사 관련 미팅을 진행하며 미팅을 통해 원하시는 꽃과 색상을 같이 논의합니다.<br>(웨딩 플라워 및 디렉팅은 엘렌디레브에서 진행합니다.)</p></details>
+        <details><summary>돌상에는 어떤 품목이 포함되나요?</summary><p>▪️ 커스텀 생화 장식<br>▪️ 수제 떡 3종<br>▪️ 케이크<br>▪️ 계절 과일<br>▪️ 아기 이름 카드<br>▪️ 케이크 토퍼</p></details>
+        <details><summary>하객 테이블에도 생화 장식이 포함되나요?</summary><p>네. 하객 식사 테이블에도 생화 화병 스타일링이 포함됩니다.</p></details>
+        <details><summary>행사에 사용한 생화를 가져갈 수 있나요?</summary><p>네. 행사 종료 후 생화를 미니 꽃다발로 포장해 드리며, 별도의 추가 비용은 없습니다.</p></details>
+        <details><summary>돌상에 사용한 떡과 과일도 가져갈 수 있나요?</summary><p>네. 행사 종료 후 수제 떡 3종과 계절 과일, 케이크 토퍼 등 돌상 구성품을 포장해 드립니다.</p></details>
+      </div>
+      <div class="faq-cat reveal"><span>04</span>식사 및 케이터링</div>
+      <div class="faq reveal">
+        <details><summary>식사는 어떻게 준비되나요?</summary><p>서로아의 협력 케이터링 업체를 통해 식사가 준비됩니다.</p></details>
+        <details><summary>행사 당일 식사를 추가로 주문할 수 있나요?</summary><p>사전 예약 인원에 맞춰 음식이 준비되므로 당일 추가 주문은 불가합니다. 예상 참석 인원을 충분히 고려하여 예약해 주세요.</p></details>
+        <details><summary>행사 전 미리 시식할 수 있나요?</summary><p>별도의 사전 시식은 진행되지 않습니다.</p></details>
+        <details><summary>음료와 주류도 식사 비용에 포함되나요?</summary><p>음료와 주류는 별도이며, 식사 상담 시 함께 안내해 드립니다.</p></details>
+      </div>
+      <div class="faq-cat reveal"><span>05</span>포토테이블 및 인쇄물</div>
+      <div class="faq reveal">
+        <details><summary>포토테이블도 기본 구성에 포함되나요?</summary><p>아기의 성장 사진과 생화 장식을 활용해 포토테이블을 준비해 드립니다.<br>사진 인화는 기본 패키지에 포함되며 안내드리는 일정에 맞춰 사진 파일만 전달해 주세요.</p></details>
+        <details><summary>하객을 위한 별도의 포토존이 있나요?</summary><p>네. 커스텀 문구 보드와 생화 센터피스로 구성된 포토존을 준비해 드립니다.</p></details>
+        <details><summary>포토존 문구를 직접 정할 수 있나요?</summary><p>네. 아기 이름이나 가족이 원하는 특별한 문구를 담아 제작할 수 있습니다.</p></details>
+        <details><summary>기본으로 제공되는 인쇄물은 무엇인가요?</summary><p>▪️ 아기 이름과 행사일이 담긴 입구 포스터<br>▪️ 아기 사진과 감사 문구가 담긴 덕담 카드<br>▪️ 돌상 아기 이름 카드<br>▪️ 포토존 커스텀 문구 보드</p></details>
+        <details><summary>사진과 문구는 언제 전달하면 되나요?</summary><p>예약 후 제작에 필요한 사진과 문구, 제출 일정 및 전달 방법을 안내해 드립니다.</p></details>
+        <details><summary>답례품도 함께 준비할 수 있나요?</summary><p>네. 답례품과 추가 인쇄물은 선택 옵션으로 별도 상담이 가능합니다.</p></details>
+      </div>
+      <div class="faq-cat reveal"><span>06</span>행사 진행 및 프로그램</div>
+      <div class="faq reveal">
+        <details><summary>돌잔치 사회자를 따로 섭외해야 하나요?</summary><p>전문 돌잔치 사회자 1인이 기본 패키지에 포함되어 있습니다.</p></details>
+        <details><summary>돌잔치는 어떤 순서로 진행되나요?</summary><p>가족 소개, 축하 인사, 성장영상 상영, 돌잡이, 케이크 이벤트, 기념 촬영 등을 중심으로 진행됩니다.</p></details>
+        <details><summary>행사 순서를 직접 정할 수 있나요?</summary><p>네. 아기의 컨디션과 가족의 요청에 맞춰 행사 순서 및 프로그램을 사전에 조율할 수 있습니다.</p></details>
+        <details><summary>성장영상 상영이 가능한가요?</summary><p>네. 스크린과 프로젝터, 음향시설이 마련되어 있으며 성장영상 상영을 지원해 드립니다.</p></details>
+        <details><summary>원하는 배경음악을 사용할 수 있나요?</summary><p>네. 희망하시는 음악이 있다면 행사 전 미리 전달해 주세요.</p></details>
+        <details><summary>마이크와 음향시설이 준비되어 있나요?</summary><p>네. 기본 음향시설과 무선 마이크가 제공됩니다.</p></details>
+      </div>
+      <div class="faq-cat reveal"><span>07</span>의상 및 편의시설</div>
+      <div class="faq reveal">
+        <details><summary>아기 의상도 제공되나요?</summary><p>아기 한복, 드레스 등 행사 의상은 개별적으로 준비해 주셔야 합니다.</p></details>
+        <details><summary>가족이 의상을 갈아입을 수 있는 공간이 있나요?</summary><p>네. 아기를 비롯해 온 가족이 편안하게 의상을 갈아입을 수 있는 별도의 환복 공간을 제공합니다.</p></details>
+        <details><summary>수유실이 마련되어 있나요?</summary><p>네. 아기와 보호자가 편안하게 이용하실 수 있는 수유 공간이 마련되어 있습니다.</p></details>
+        <details><summary>기저귀를 교환할 수 있는 공간이 있나요?</summary><p>네. 아기를 위한 기저귀 교환 공간이 마련되어 있습니다.</p></details>
+        <details><summary>아기 의자가 제공되나요?</summary><p>네. 아기 의자를 제공해 드립니다. 필요한 수량을 사전에 말씀해 주세요.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="babypricing" class="page-section">
+    <div class="page-head">
+      <div class="eyebrow">Baby — Pricing</div>
+      <h1>예상 견적</h1>
+    </div>
+    <div class="wrap">
+      <div class="est reveal">
+        <div class="est-field">
+          <p class="est-lab">참석 인원</p>
+          <input type="number" id="estPeople" inputmode="numeric" min="1" max="250" value="50" aria-label="참석 인원">
+          <p class="est-hint">기본 패키지는 50인까지 포함 · 최대 250명</p>
+        </div>
+        <div class="est-field">
+          <p class="est-lab">식사 (1인 기준)</p>
+          <div class="est-meals">
+            <button type="button" class="est-meal" data-price="44000" data-name="베이직" aria-pressed="true"><b>베이직</b><span>44,000원<br>15종</span></button>
+            <button type="button" class="est-meal" data-price="55000" data-name="디럭스" aria-pressed="false"><b>디럭스</b><span>55,000원<br>18종</span></button>
+            <button type="button" class="est-meal" data-price="66000" data-name="프리미엄" aria-pressed="false"><b>프리미엄</b><span>66,000원<br>21종</span></button>
+          </div>
+        </div>
+        <div class="est-field">
+          <p class="est-lab">옵션</p>
+          <label class="est-opt"><input type="checkbox" id="estTwin"> 쌍둥이 돌잔치 (+300,000원)</label>
+        </div>
+        <div class="est-list" id="estList"></div>
+        <div class="est-total"><span class="k">예상 총 금액</span><span class="v" id="estTotal">0원</span></div>
+        <p class="est-note">※ 입력하신 인원 기준의 예상 견적입니다.<br>※ 음료·주류는 소모량에 따라 달라지며 별도입니다.<br>※ 정확한 금액은 상담 시 안내해 드립니다.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= CONTACT ================= -->
   <section id="contact" class="page-section" style="padding-bottom:100px;">
     <div class="page-head" style="padding-bottom:60px;">
@@ -655,10 +784,51 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
       }
     });
     group.addEventListener('mouseleave', () => group.classList.remove('closed'));
+    group.addEventListener('mouseenter', () => { if (window.innerWidth > 900) group.classList.remove('closed'); });
     group.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); group.classList.toggle('open'); }
     });
   });
+
+  // FAQ: 한 질문을 열면 같은 페이지의 다른 질문은 접기
+  document.querySelectorAll('.faq details').forEach(d => {
+    d.addEventListener('toggle', () => {
+      if (!d.open) return;
+      const sec = d.closest('.page-section');
+      sec.querySelectorAll('.faq details[open]').forEach(o => { if (o !== d && !d.contains(o) && !o.contains(d)) o.removeAttribute('open'); });
+    });
+  });
+
+  // 돌잔치 예상 견적 계산기
+  (function(){
+    const BASE = 3500000, BASE_SEATS = 50, EXTRA = 20000, TWIN = 300000, MAXP = 250;
+    const inp = document.getElementById('estPeople'), twin = document.getElementById('estTwin');
+    const list = document.getElementById('estList'), totalEl = document.getElementById('estTotal');
+    const meals = document.querySelectorAll('.est-meal');
+    if (!inp) return;
+    const won = n => n.toLocaleString('ko-KR') + '원';
+    function calc(){
+      let n = parseInt(inp.value, 10);
+      if (isNaN(n) || n < 1) n = 0;
+      if (n > MAXP) n = MAXP;
+      const m = document.querySelector('.est-meal[aria-pressed="true"]');
+      const mp = parseInt(m.dataset.price, 10);
+      const extraN = Math.max(0, n - BASE_SEATS);
+      const rows = [['돌잔치 패키지', '50인 좌석 포함', BASE]];
+      if (extraN > 0) rows.push(['추가 좌석', extraN + '명 × ' + won(EXTRA), extraN * EXTRA]);
+      rows.push(['식사 · ' + m.dataset.name, n + '명 × ' + won(mp), n * mp]);
+      if (twin.checked) rows.push(['쌍둥이 돌잔치', '', TWIN]);
+      rows.push(['오픈 이벤트 · 포토부스 이용권', '50만 원 상당', '포함']);
+      rows.push(['오픈 이벤트 · 돌스냅 촬영', '50만 원 상당', '포함']);
+      list.innerHTML = rows.map(r => '<div class="est-row"><div>' + r[0] + (r[1] ? '<small>' + r[1] + '</small>' : '') + '</div><div class="v">' + (typeof r[2] === 'number' ? won(r[2]) : r[2]) + '</div></div>').join('');
+      totalEl.textContent = won(rows.reduce((a, r) => a + (typeof r[2] === 'number' ? r[2] : 0), 0));
+    }
+    inp.addEventListener('input', calc);
+    inp.addEventListener('blur', () => { let n = parseInt(inp.value, 10); if (isNaN(n) || n < 1) n = 1; if (n > MAXP) n = MAXP; inp.value = n; calc(); });
+    twin.addEventListener('change', calc);
+    meals.forEach(b => b.addEventListener('click', () => { meals.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); calc(); }));
+    calc();
+  })();
 
   const io = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -674,6 +844,8 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
     '#birthday': 'FIRST BIRTHDAY | SEOROA',
     '#rental': 'SPACE RENTAL | SEOROA',
     '#faq': 'FAQ | SEOROA',
+    '#babypricing': '돌잔치 예상 견적 | SEOROA',
+    '#babyfaq': '돌잔치 FAQ | SEOROA',
     '#contact': 'CONTACT | SEOROA'
   };
   const HOME_TITLE = '서로아 | 프라이빗 하우스웨딩 베뉴';
@@ -685,13 +857,14 @@ gtag('config','G-76BB9X5HK7',{send_page_view:false});
       const el = document.getElementById(key.slice(1));
       const active = isPage && key === hash;
       el.style.display = active ? 'block' : 'none';
-      if (active) el.querySelectorAll('.reveal').forEach(r => io.observe(r));
+      if (active) el.querySelectorAll('.reveal').forEach(r => { r.classList.add('in'); });
     });
     document.title = isPage ? PAGES[hash] : HOME_TITLE;
     try{ if(typeof gtag==='function'){ gtag('event','page_view',{page_title:document.title,page_location:location.origin+location.pathname+(isPage?hash:''),page_path:'/'+(isPage?hash:'')}); } }catch(e){}
     document.documentElement.classList.toggle('is-home', !isPage);
     document.documentElement.classList.toggle('is-about', hash === '#about');
-    document.querySelectorAll('.nav-group.open').forEach(g => g.classList.remove('open'));
+    document.querySelectorAll('.nav-group').forEach(g => { g.classList.remove('open'); g.classList.add('closed'); });
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
     window.scrollTo(0, 0);
   }
   applyPageState();
