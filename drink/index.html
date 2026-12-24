@@ -78,6 +78,10 @@ main{max-width:440px;margin:0 auto;padding:0 28px}
   </div>
   <div class="list" id="list"></div>
   <div class="note">
+    <label for="who">신랑·신부님 성함 (필수)</label>
+    <input id="who" maxlength="30" autocomplete="off" placeholder="예) 홍길동 · 김영희">
+  </div>
+  <div class="note" style="margin-top:14px">
     <label for="memo">요청사항 (선택)</label>
     <input id="memo" maxlength="60" autocomplete="off" placeholder="예) 샷 연하게">
   </div>
@@ -145,7 +149,9 @@ function summary() {
 $("send").onclick = function () {
   var err = $("err"); err.textContent = "";
   var memo = $("memo").value.trim();
-  var body = summary().join("\n") + (memo ? "\n\n요청: " + memo : "");
+  var who = $("who").value.trim();
+  if (!who) { err.textContent = "신랑·신부님 성함을 입력해 주세요."; $("who").focus(); return; }
+  var body = (who ? "성함: " + who + "\n\n" : "") + summary().join("\n") + (memo ? "\n\n요청: " + memo : "");
   var btn = $("send"); btn.disabled = true; btn.textContent = "SENDING…";
   fetch(DISCORD, {
     method: "POST",
@@ -165,6 +171,7 @@ $("send").onclick = function () {
 $("again").onclick = function () {
   state.forEach(function (o) { for (var t in o) o[t] = 0; });
   $("memo").value = "";
+  $("who").value = "";
   $("done").style.display = "none"; $("order").style.display = "block"; $("bar").style.display = "block";
   render();
 };
