@@ -13,7 +13,7 @@ html.ok{visibility:visible}
 <script>
 // ===== 설정: 여기만 수정하세요 =====
 var KEY = "9f05a9";                      // QR 주소 뒤에 붙는 ?k=값 (바꿔도 됨)
-var TOPIC = "seoroa-drinks-772f07e015f2";                  // 사장님 ntfy 앱에서 구독할 주소
+var DISCORD = "https://discord.com/api/webhooks/1585473851956142120/8QWjmN87xZfdZd7_NNSp6KYjgJYfWhUmQDO5vO04q6kGsTm3z0D1R8OZ6U1zobWNZttX";   // 디스코드 웹훅 주소 (https://discord.com/api/webhooks/...)
 var MENU = [
   { name: "아메리카노", temps: ["HOT", "ICE"] },
   { name: "캐모마일",   temps: ["HOT", "ICE"] },
@@ -148,10 +148,10 @@ $("send").onclick = function () {
   var memo = $("memo").value.trim();
   var body = summary().join("\n") + (memo ? "\n\n요청: " + memo : "");
   var btn = $("send"); btn.disabled = true; btn.textContent = "SENDING…";
-  fetch("https://ntfy.sh/", {
+  fetch(DISCORD, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ topic: TOPIC, title: "☕ 음료 주문", message: body, tags: ["coffee"], priority: 4 })
+    body: JSON.stringify({ content: "☕ **음료 주문**\n" + body })
   }).then(function (res) {
     if (!res.ok) throw new Error(res.status);
     $("sum").textContent = "주문이 접수되었습니다.\n잠시만 기다려주세요🙏🏻\n\n" + body;
